@@ -1,0 +1,6 @@
+{
+  "name": "BidReady",
+  "description": "AI Grant and RFP Response Automation Platform with deterministic compliance extraction, evidence matching, proposal drafting, readiness scoring, and submission gating.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
